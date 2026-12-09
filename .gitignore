@@ -1,0 +1,25 @@
+# builds and work folders
+build/
+build2/
+work/
+*.mo
+*.o
+*.obj
+*.exe
+*.cmd
+__pycache__/
+*.pyc
+
+# camera files, recordings and firmware: never in this repository
+*.MLV
+*.mlv
+*.M[0-9][0-9]
+*.DNG
+*.dng
+*.MOV
+*.mp4
+*.LOG
+*.log
+ROM*.BIN
+*.FIR
+*.fir

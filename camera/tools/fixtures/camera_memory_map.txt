@@ -1,0 +1,7 @@
+# the camera's memory map as Magic Lantern 2026 / uhd32 24.5 printed it at startup (5D3 1.2.3, crop_rec preset 15);
+# read by pc_test_rec25.py: shoot memory and SRM pieces, address + KiB
+   shoot: 4742910c+3920 4720d064+720 473910d0+128 473e90f4+112 473690b8+80 5ff280e4+848 5d7280e4+848 5af280e4+848 587280e4+848 56000064+32768 58000070+7328 58800064+32768
+   shoot: 5a800070+7328 5b000064+32768 5d000070+7328 5d800064+32768 5f800070+3456
+   shoot: 17 pieces, 164864 KiB in the 17 listed
+   SRM: 42000064+40096
+   SRM: 1 pieces, 40096 KiB in the 1 listed
